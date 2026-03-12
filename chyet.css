@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Patrick+Hand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Patrick+Hand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Nosifer&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Patrick+Hand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+*{
+   
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: 0;
+    outline: 0;
+    
+
+}
+html{
+    font-size: 90%;
+}
+body{
+     width: 100%;
+     height: 100vh;
+     background-color:#1A3263;
+}
+.bg-video{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    margin: 0;
+}
+.logo{
+    
+    width: 400px;
+   margin: 0;
+    height: auto;
+    margin-top: solide #740A03 10px;
+}
+.text-decoration{
+    position: absolute;
+    top: 400px;
+    left :50px;
+    display: flex;
+    align-items:center;
+    gap: 5px;
+    z-index: 10;
+    margin: 0;
+}
+.text-section{
+   position: absolute;
+   top: 150px;
+   left: 210px;
+   z-index: 10;
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+    margin-top: 300px;
+    margin-right: 300px;
+    padding-left: 110px;
+}
+
+
+.text-section h2{
+    color: #740A03;
+    font-size: 2rem;
+    margin: 0;
+}
+.paraghraph{
+    color: aliceblue;
+    font-size: 1rem;
+    margin: 0;
+    
+}
+.lign{
+    width: 50%;
+    height: 4px;
+    background-color: #740A03;
+    margin-top: 550px;
+    
+}
+
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: -1;
+}
+header{
+    margin-top:20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    filter: drop-shadow(10px);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    z-index: 100;
+    
+}
+.lip{
+    color: white;
+    font-weight: 900;
+    font-size: 30px;
+    transition: color 0.3s ease;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 60px;
+    text-decoration: none;
+    
+}
+.po{
+    color:#740A03;
+    font-size: 30px;
+    
+
+}
+.lip:hover{
+    color: #740A03;
+}
+nav a{
+    position:relative;
+    color: azure;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    transition: all 0.3 ease;
+}
+nav a{
+    font-size: 1rem;
+    color:white;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+nav a:hover{
+color: #CF0F0F;
+
+  
+}
+
+
+.text{
+   color: aliceblue;
+   padding-top: 200px;
+   text-align: center;
+}
+.fond{
+    
+    width: 1200px;
+    height: auto;
+    display: block;
+    margin-top: 50px;
+   margin-left: 30px;
+     
+}
+
+.icon{
+    display: flex;
+font-size: 14px;
+color: aliceblue;
+
+
+transform: translateY(-50%);
+transition: transform 0.3s ease, color 0.3s ease;
+
+}
+.social-media{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+
+}
+.propos{
+    width: 1000px;
+    height: auto;
+    display: block;
+    margin-top:50px;
+    margin-left: 150px;  
+
+}
+.three-images{
+    display: flex;
+    gap: 0px;
+    justify-content: center;
+    align-items: center;
+    
+   
+}
+
+.three{
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+   
+
+}
+.lieux{
+    font-size: 30px;
+    color: #740A03;
+    border-left: #740A03 solid 3px ;
+     padding-left:10px;
+     font-family: "Nosifer" , cursive;
+     font-weight: 10px;
+     letter-spacing: 4px;
+     
+ 
+}
+.lieux-2{
+    font-size: 20px;
+    color: aliceblue;
+   font-family: "EB Garamond", sans-serif;
+   font-weight: 500px;
+   font-size: 20px;
+   line-height: 24px;
+}
+.text-2{
+    display: flex;
+   align-items: center;
+   gap: 10px;
+   margin: 100px 60px 20px 60px ;
+    
+}
+.place{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    gap: 20px;
+}
+.for-place{
+width: 400px;
+transition: transform 0.5s ease; 
+}
+ .for-place:hover{
+    transform: scale(1.2) ;
+}
+.adaa{
+      font-size: 50px;
+    color: #740A03;
+    
+     padding-left:10px;
+     font-family: "Nosifer" , cursive;
+     font-weight: 10px;
+     letter-spacing: 4px;
+     margin: 20px 50px;
+     border-bottom: 3px #740A03 solid;
+     width: 50%;
+     padding-bottom: 1px;
+    
+ 
+}
+.adaaa{
+    color: aliceblue;
+    font-size: 20px;
+     font-family: "EB Garamond", sans-serif;
+     margin: 20px  50px;
+     font-weight: 30px;
+     letter-spacing: 1px;
+}
+.histoire-de-ada{
+    color: #740A03;
+    font-family: "Playwrite NZ Basic", cursive;
+    
+    font-size: 30px;
+    
+}
+.paraghraph-ada{
+    color: aliceblue;
+     font-family: "EB Garamond", sans-serif;
+     font-size: 15px;
+}
+.ida{
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+
+}
+.right{
+    margin: 50px 50px;
+    width: 30%;
+    margin-top: 0px;
+}
+.left img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: slide 30s infinite;
+    opacity: 0;
+    
+}
+.left{
+    width: 70%;
+    margin: 20px;
+    position: relative;
+   overflow: hidden;
+}
+.left img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.left img:nth-child(2) {
+  animation-delay: 10s;
+}
+
+.left img:nth-child(3) {
+  animation-delay: 20s;
+}
+@keyframes slide {
+  0% {
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  35% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+
+
+
+.paraghraph-ada{
+    margin-top: 20px; 
+}
+
+.nous h2{
+   
+    color: aliceblue;
+    text-align: right;
+    writing-mode: sideways-rl;
+    
+    border-bottom: solid  2px;
+    padding-bottom: 10px;
+}
+.nous{
+    right: 20px;
+    top: 30%;
+     position: absolute;
+     display: flex;
+     flex-direction:column ;
+     gap: 20px;
+     align-items: center;
+}
